@@ -5,4 +5,4 @@
 - **Tu permiso:** ninguno. Entras como cualquier persona de internet.
 - **Cómo se contribuye:** issues con plantilla y PR desde un fork. Ver `CONTRIBUTING.md`.
 
-**Por qué así:** así llegarán los reportes del anotador cuando sea público. Lo de afuera se atiende en los issues de GitHub; lo interno, más adelante, en YouTrack.
+**Por qué así:** así llegan los reportes y aportes de personas de afuera en un proyecto público: por issues con plantilla y PR desde un fork.
